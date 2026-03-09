@@ -1,0 +1,120 @@
+{
+  "brand": "Apple",
+  "modelFamilies": [
+    {
+      "match": ["iphone 15", "iphone15", "iphone 15 pro", "iphone 15 plus", "iphone 14", "iphone14", "iphone 13", "iphone13", "iphone 12", "iphone12"],
+      "displayName": "iPhone",
+      "sections": [
+        {
+          "id": "packaging",
+          "title": "Packaging check",
+          "description": "Verify the box before opening.",
+          "steps": [
+            {
+              "id": "pkg-seal",
+              "title": "Box seal is intact",
+              "description": "No signs of tampering or resealing.",
+              "category": "packaging",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "pkg-damage",
+              "title": "No visible damage to the box",
+              "category": "packaging",
+              "source": "static"
+            },
+            {
+              "id": "pkg-model",
+              "title": "Correct product model on the box",
+              "description": "Model name and variant match what you ordered.",
+              "category": "packaging",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "Identity / IMEI & serial",
+          "description": "Verify the device matches the box and is genuine.",
+          "steps": [
+            {
+              "id": "id-imei-box",
+              "title": "IMEI on box matches the phone",
+              "description": "Find IMEI in Settings > General > About, or on the SIM tray.",
+              "category": "identity",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "id-serial-apple",
+              "title": "Verify serial number on Apple’s website",
+              "description": "Go to checkcoverage.apple.com and enter the serial to confirm warranty and activation status.",
+              "category": "identity",
+              "critical": true,
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Hardware check",
+          "steps": [
+            {
+              "id": "hw-screen",
+              "title": "Screen condition",
+              "description": "No cracks, deep scratches, or dead pixels.",
+              "category": "hardware",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "hw-buttons",
+              "title": "Buttons work (volume, power, mute)",
+              "category": "hardware",
+              "source": "static"
+            },
+            {
+              "id": "hw-camera-lens",
+              "title": "Camera lens is clean and scratch-free",
+              "category": "hardware",
+              "source": "static"
+            },
+            {
+              "id": "hw-speaker",
+              "title": "Speaker and earpiece work",
+              "description": "Play audio or make a test call.",
+              "category": "hardware",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "accessories",
+          "title": "Accessories check",
+          "description": "Confirm items inside the box.",
+          "steps": [
+            {
+              "id": "acc-cable",
+              "title": "USB cable (Lightning or USB-C) included",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-sim-tool",
+              "title": "SIM ejector tool included",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-docs",
+              "title": "Documentation / warranty card",
+              "category": "accessories",
+              "source": "static"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

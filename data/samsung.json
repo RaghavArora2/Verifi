@@ -1,0 +1,124 @@
+{
+  "brand": "Samsung",
+  "modelFamilies": [
+    {
+      "match": ["s23", "s24", "galaxy s23", "galaxy s24", "s23 ultra", "s24 ultra", "galaxy s23 ultra", "galaxy s24 ultra", "a54", "a34"],
+      "displayName": "Samsung Galaxy",
+      "sections": [
+        {
+          "id": "packaging",
+          "title": "Packaging check",
+          "description": "Verify the box before opening.",
+          "steps": [
+            {
+              "id": "pkg-seal",
+              "title": "Box seal is intact",
+              "description": "No signs of tampering or resealing.",
+              "category": "packaging",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "pkg-damage",
+              "title": "No visible damage to the box",
+              "category": "packaging",
+              "source": "static"
+            },
+            {
+              "id": "pkg-model",
+              "title": "Correct model name on the box",
+              "description": "Model and variant match what you ordered.",
+              "category": "packaging",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "Identity / IMEI",
+          "description": "Verify the device matches the box.",
+          "steps": [
+            {
+              "id": "id-imei-box",
+              "title": "IMEI on box matches the phone",
+              "description": "Find IMEI in Settings > About phone > Status, or dial *#06#.",
+              "category": "identity",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "id-serial",
+              "title": "Serial number matches (if printed on box)",
+              "category": "identity",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Hardware check",
+          "steps": [
+            {
+              "id": "hw-screen",
+              "title": "Screen condition",
+              "description": "No cracks, deep scratches, or dead pixels.",
+              "category": "hardware",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "hw-buttons",
+              "title": "Buttons work (volume, power, Bixby if present)",
+              "category": "hardware",
+              "source": "static"
+            },
+            {
+              "id": "hw-camera-lens",
+              "title": "Camera lenses are clean and scratch-free",
+              "category": "hardware",
+              "source": "static"
+            },
+            {
+              "id": "hw-speaker",
+              "title": "Speaker and earpiece work",
+              "description": "Play audio or make a test call.",
+              "category": "hardware",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "accessories",
+          "title": "Accessories check",
+          "description": "Confirm items inside the box.",
+          "steps": [
+            {
+              "id": "acc-cable",
+              "title": "USB cable (USB-C) included",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-charger",
+              "title": "Charger / adapter (if included for your region)",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-sim-tool",
+              "title": "SIM ejector tool included",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-docs",
+              "title": "Quick start guide / documentation",
+              "category": "accessories",
+              "source": "static"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

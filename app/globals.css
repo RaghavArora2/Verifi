@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes shimmer {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+@layer base {
+  body {
+    @apply m-0 min-h-screen bg-neutral-50 text-neutral-900 antialiased;
+  }
+}
+
+/* Step 2.2: Semantic typography – use these classes for consistency */
+@layer components {
+  /* Landing headline: mobile 3xl, desktop larger */
+  .text-display {
+    @apply text-3xl font-semibold text-neutral-900 md:text-4xl;
+  }
+  /* Section / step titles */
+  .text-title {
+    @apply text-xl font-semibold text-neutral-900;
+  }
+  /* Main body copy */
+  .text-body {
+    @apply text-base text-neutral-700;
+  }
+  /* Helper text, captions, secondary info */
+  .text-caption {
+    @apply text-xs text-neutral-500;
+  }
+
+  /* Step 2.3: Spacing & layout – stick to scale 2, 3, 4, 6, 8 (Tailwind p-2, p-4, p-6, etc.) */
+  /* Main page wrapper: centered, max-width, horizontal padding */
+  .page-container {
+    @apply max-w-md mx-auto px-4 py-4 min-h-screen;
+  }
+  /* Vertical rhythm between sections */
+  .section-gap {
+    @apply space-y-6;
+  }
+  /* Card inner padding – use p-4 or p-5 only */
+  .card-padding {
+    @apply p-4;
+  }
+
+  /* Inline messages: same tone and styling across pages */
+  .message-error {
+    @apply text-sm text-danger-600 bg-danger-50 border border-danger-200 rounded-lg px-3 py-2;
+  }
+  .message-warning {
+    @apply text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2;
+  }
+
+  /* Stitch landing: glassmorphism, hero gradient, scroll reveal */
+  .glass-card {
+    background: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .text-glow {
+    text-shadow: 0 0 15px rgba(0, 163, 255, 0.5);
+  }
+  .hero-gradient {
+    background: radial-gradient(circle at 50% -20%, #004a75 0%, #05070a 100%);
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  }
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

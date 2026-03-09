@@ -1,0 +1,124 @@
+{
+  "brand": "OnePlus",
+  "modelFamilies": [
+    {
+      "match": ["oneplus 12", "oneplus12", "oneplus 11", "oneplus11", "oneplus 10", "oneplus 9", "oneplus nord", "nord ce", "nord 3"],
+      "displayName": "OnePlus",
+      "sections": [
+        {
+          "id": "packaging",
+          "title": "Packaging check",
+          "description": "Verify the box before opening.",
+          "steps": [
+            {
+              "id": "pkg-seal",
+              "title": "Box seal is intact",
+              "description": "No signs of tampering or resealing.",
+              "category": "packaging",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "pkg-damage",
+              "title": "No visible damage to the box",
+              "category": "packaging",
+              "source": "static"
+            },
+            {
+              "id": "pkg-model",
+              "title": "Correct model name on the box",
+              "description": "Model and variant match what you ordered.",
+              "category": "packaging",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "Identity / IMEI",
+          "description": "Verify the device matches the box.",
+          "steps": [
+            {
+              "id": "id-imei-box",
+              "title": "IMEI on box matches the phone",
+              "description": "Find IMEI in Settings > About device > Status, or dial *#06#.",
+              "category": "identity",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "id-serial",
+              "title": "Serial number matches (if printed on box)",
+              "category": "identity",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Hardware check",
+          "steps": [
+            {
+              "id": "hw-screen",
+              "title": "Screen condition",
+              "description": "No cracks, deep scratches, or dead pixels.",
+              "category": "hardware",
+              "critical": true,
+              "source": "static"
+            },
+            {
+              "id": "hw-buttons",
+              "title": "Alert slider and buttons work (volume, power)",
+              "category": "hardware",
+              "source": "static"
+            },
+            {
+              "id": "hw-camera-lens",
+              "title": "Camera lenses are clean and scratch-free",
+              "category": "hardware",
+              "source": "static"
+            },
+            {
+              "id": "hw-speaker",
+              "title": "Speaker and earpiece work",
+              "description": "Play audio or make a test call.",
+              "category": "hardware",
+              "source": "static"
+            }
+          ]
+        },
+        {
+          "id": "accessories",
+          "title": "Accessories check",
+          "description": "Confirm items inside the box.",
+          "steps": [
+            {
+              "id": "acc-cable",
+              "title": "USB cable (USB-C) and adapter (if included)",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-case",
+              "title": "Protective case (if bundled)",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-sim-tool",
+              "title": "SIM ejector tool included",
+              "category": "accessories",
+              "source": "static"
+            },
+            {
+              "id": "acc-docs",
+              "title": "Quick start guide / documentation",
+              "category": "accessories",
+              "source": "static"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
