@@ -28,7 +28,7 @@ export async function POST(request: Request) {
         if (!stepId || !title || !category) return null;
         return { stepId, title, category, notes };
       })
-      .filter((s): s is ProblemStepInput => s !== null);
+      .filter((s: ProblemStepInput | null): s is ProblemStepInput => s !== null);
 
     if (problemSteps.length === 0) {
       return NextResponse.json(
